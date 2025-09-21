@@ -1,0 +1,64 @@
+{
+  "jobs": [
+    {
+      "title": "Machine Learning Engineer",
+      "company": "Google",
+      "location": "Bangalore, India",
+      "link": "https://careers.google.com/jobs/ml-engineer"
+    },
+    {
+      "title": "AI Research Intern",
+      "company": "Microsoft Research",
+      "location": "Hyderabad, India",
+      "link": "https://careers.microsoft.com/internships"
+    },
+    {
+      "title": "Data Scientist",
+      "company": "TCS",
+      "location": "Mumbai, India",
+      "link": "https://www.tcs.com/careers"
+    },
+    {
+      "title": "Computer Vision Engineer",
+      "company": "NVIDIA",
+      "location": "Remote",
+      "link": "https://www.nvidia.com/en-us/about-nvidia/careers/"
+    },
+    {
+      "title": "AI Product Analyst",
+      "company": "Flipkart",
+      "location": "Bangalore, India",
+      "link": "https://www.flipkartcareers.com"
+    },
+    {
+      "title": "Deep Learning Intern",
+      "company": "Intel",
+      "location": "Remote",
+      "link": "https://jobs.intel.com"
+    },
+    {
+      "title": "AI/ML Developer",
+      "company": "Zoho",
+      "location": "Chennai, India",
+      "link": "https://www.zoho.com/careers/"
+    },
+    {
+      "title": "NLP Engineer",
+      "company": "Amazon",
+      "location": "Hyderabad, India",
+      "link": "https://www.amazon.jobs"
+    },
+    {
+      "title": "AI Solutions Architect",
+      "company": "Infosys",
+      "location": "Pune, India",
+      "link": "https://www.infosys.com/careers"
+    },
+    {
+      "title": "AI Teaching Assistant",
+      "company": "Scaler Academy",
+      "location": "Remote",
+      "link": "https://www.scaler.com/careers/"
+    }
+  ]
+}
